@@ -1,0 +1,3 @@
+# Local working copy of the source docs; the published site comes from
+# piteengine/pite and lands on the gh-pages branch.
+/docs/
