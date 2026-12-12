@@ -1,0 +1,399 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1040" width="2000" height="1040" font-family="Inter, Segoe UI, system-ui, sans-serif">
+<rect width="2000" height="1040" fill="#0B0E11"/>
+<text x="16" y="32" fill="#E6E9EC" font-size="22" font-weight="700">Pite Progress Status</text>
+<text x="16" y="54" fill="#9AA3AD" font-size="13">Granular 2D Game Engine Capability &amp; Gap Analysis — Rust Core + Python 3.12 + Visual Editor</text>
+<rect x="16.0" y="84.0" width="977.0" height="940.0" rx="8" fill="#101419" stroke="#2A3138" stroke-width="1.5"/>
+<text x="28.0" y="106.0" fill="#E6E9EC" font-size="13.5" font-weight="700">Engineering Status &amp; Scope (Area = Complexity, Color = Status)</text>
+<rect x="24.5" y="118.5" width="319.2" height="482.3" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="31.5" y="133.0" fill="#E6E9EC" font-size="11" font-weight="700">Visual Editor</text>
+<rect x="29.0" y="141.0" width="101.4" height="114.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="141.0" width="101.4" height="114.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Scene Tree &amp;…</text></svg>
+<rect x="133.4" y="141.0" width="101.4" height="114.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="133.4" y="141.0" width="101.4" height="114.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Viewport Giz…</text></svg>
+<rect x="237.8" y="141.0" width="101.4" height="114.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="237.8" y="141.0" width="101.4" height="114.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Schema-Drive…</text></svg>
+<rect x="29.0" y="258.0" width="101.4" height="114.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="258.0" width="101.4" height="114.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Pyright LSP …</text></svg>
+<rect x="133.4" y="258.0" width="101.4" height="114.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="133.4" y="258.0" width="101.4" height="114.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Dedicated At…</text></svg>
+<rect x="237.8" y="258.0" width="101.4" height="114.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="237.8" y="258.0" width="101.4" height="114.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Visual Anima…</text></svg>
+<rect x="29.0" y="375.0" width="105.9" height="109.1" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="375.0" width="105.9" height="109.1" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Runtime Prof…</text></svg>
+<rect x="29.0" y="487.2" width="105.9" height="109.1" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="487.2" width="105.9" height="109.1" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Python Break…</text></svg>
+<rect x="137.9" y="375.0" width="65.1" height="86.7" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="137.9" y="375.0" width="65.1" height="86.7" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Dockab…</text></svg>
+<rect x="206.0" y="375.0" width="65.1" height="86.7" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="206.0" y="375.0" width="65.1" height="86.7" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Projec…</text></svg>
+<rect x="274.1" y="375.0" width="65.1" height="86.7" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="274.1" y="375.0" width="65.1" height="86.7" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Playte…</text></svg>
+<rect x="137.9" y="464.7" width="87.8" height="64.3" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="137.9" y="464.7" width="87.8" height="64.3" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Code Edito…</text></svg>
+<rect x="137.9" y="532.0" width="87.8" height="64.3" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="137.9" y="532.0" width="87.8" height="64.3" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">TileMap Vi…</text></svg>
+<rect x="228.7" y="464.7" width="53.7" height="104.6" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="228.7" y="464.7" width="53.7" height="104.6" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Asset…</text></svg>
+<rect x="285.4" y="464.7" width="53.7" height="104.6" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="285.4" y="464.7" width="53.7" height="104.6" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Edito…</text></svg>
+<rect x="228.7" y="572.4" width="110.5" height="23.9" rx="3" fill="#c97a20" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="228.7" y="572.4" width="110.5" height="23.9" overflow="hidden"><text x="5" y="14.5" fill="#fff8ee" font-size="10.5" font-weight="600">Editor Theme …</text></svg>
+<rect x="24.5" y="605.8" width="319.2" height="409.7" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="31.5" y="620.3" fill="#E6E9EC" font-size="11" font-weight="700">Scripting &amp; Gameplay</text>
+<rect x="29.0" y="628.3" width="153.6" height="112.7" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="628.3" width="153.6" height="112.7" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Embedded Python 3.1…</text></svg>
+<rect x="185.6" y="628.3" width="153.6" height="112.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="185.6" y="628.3" width="153.6" height="112.7" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Multiplayer / Netwo…</text></svg>
+<rect x="29.0" y="744.0" width="131.2" height="87.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="744.0" width="131.2" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Descriptors, get…</text></svg>
+<rect x="29.0" y="834.0" width="131.2" height="87.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="834.0" width="131.2" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Tweens (pite.twe…</text></svg>
+<rect x="29.0" y="924.0" width="131.2" height="87.0" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="29.0" y="924.0" width="131.2" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Live Hot Reload</text></svg>
+<rect x="163.2" y="744.0" width="116.3" height="98.2" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="163.2" y="744.0" width="116.3" height="98.2" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Pathfinding / …</text></svg>
+<rect x="282.5" y="744.0" width="56.6" height="98.2" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="282.5" y="744.0" width="56.6" height="98.2" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">User …</text></svg>
+<rect x="163.2" y="845.3" width="68.6" height="81.4" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="163.2" y="845.3" width="68.6" height="81.4" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Project…</text></svg>
+<rect x="163.2" y="929.6" width="68.6" height="81.4" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="163.2" y="929.6" width="68.6" height="81.4" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Frame-B…</text></svg>
+<rect x="234.8" y="845.3" width="104.4" height="53.2" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="234.8" y="845.3" width="104.4" height="53.2" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">pite.action …</text></svg>
+<rect x="234.8" y="901.5" width="104.4" height="53.2" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="234.8" y="901.5" width="104.4" height="53.2" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Gamepad / Co…</text></svg>
+<rect x="234.8" y="957.8" width="104.4" height="53.2" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="234.8" y="957.8" width="104.4" height="53.2" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Localization…</text></svg>
+<rect x="348.7" y="118.5" width="315.4" height="404.0" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="355.7" y="133.0" fill="#E6E9EC" font-size="11" font-weight="700">Scene &amp; Core</text>
+<rect x="353.2" y="141.0" width="151.7" height="113.9" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="141.0" width="151.7" height="113.9" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">AnimationPlayer / K…</text></svg>
+<rect x="507.9" y="141.0" width="151.7" height="113.9" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="507.9" y="141.0" width="151.7" height="113.9" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">2D Skeletal / Bone2…</text></svg>
+<rect x="353.2" y="257.9" width="88.7" height="128.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="257.9" width="88.7" height="128.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Node &amp; Nod…</text></svg>
+<rect x="353.2" y="389.5" width="88.7" height="128.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="389.5" width="88.7" height="128.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">.ptscn TOM…</text></svg>
+<rect x="444.8" y="257.9" width="142.2" height="80.1" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="444.8" y="257.9" width="142.2" height="80.1" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">AnimationTree / S…</text></svg>
+<rect x="590.0" y="257.9" width="69.6" height="80.1" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="590.0" y="257.9" width="69.6" height="80.1" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Binary …</text></svg>
+<rect x="444.8" y="341.0" width="64.0" height="87.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="444.8" y="341.0" width="64.0" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Reusab…</text></svg>
+<rect x="444.8" y="431.0" width="64.0" height="87.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="444.8" y="431.0" width="64.0" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Scene …</text></svg>
+<rect x="511.8" y="341.0" width="72.4" height="77.0" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="511.8" y="341.0" width="72.4" height="77.0" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Custom …</text></svg>
+<rect x="587.2" y="341.0" width="72.4" height="77.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="587.2" y="341.0" width="72.4" height="77.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Camera2…</text></svg>
+<rect x="511.8" y="421.0" width="57.3" height="97.0" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="511.8" y="421.0" width="57.3" height="97.0" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Camer…</text></svg>
+<rect x="572.1" y="421.0" width="42.2" height="63.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="617.4" y="421.0" width="42.2" height="63.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="572.1" y="487.7" width="87.4" height="30.3" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="572.1" y="487.7" width="87.4" height="30.3" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Timer Node</text></svg>
+<rect x="669.1" y="118.5" width="315.4" height="404.0" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="676.1" y="133.0" fill="#E6E9EC" font-size="11" font-weight="700">2D Rendering &amp; VFX</text>
+<rect x="673.6" y="141.0" width="151.7" height="113.9" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="673.6" y="141.0" width="151.7" height="113.9" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">wgpu Batch Sprite R…</text></svg>
+<rect x="828.3" y="141.0" width="151.7" height="113.9" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="828.3" y="141.0" width="151.7" height="113.9" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Custom 2D Shaders &amp;…</text></svg>
+<rect x="673.6" y="257.9" width="88.7" height="128.6" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="673.6" y="257.9" width="88.7" height="128.6" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">TileMap2D …</text></svg>
+<rect x="673.6" y="389.5" width="88.7" height="128.6" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="673.6" y="389.5" width="88.7" height="128.6" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">2D Particl…</text></svg>
+<rect x="765.3" y="257.9" width="142.2" height="80.1" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="765.3" y="257.9" width="142.2" height="80.1" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">2D Lighting &amp; Sha…</text></svg>
+<rect x="910.4" y="257.9" width="69.6" height="80.1" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="910.4" y="257.9" width="69.6" height="80.1" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Sprite2D</text></svg>
+<rect x="765.3" y="341.0" width="64.0" height="87.0" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="765.3" y="341.0" width="64.0" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Animat…</text></svg>
+<rect x="765.3" y="431.0" width="64.0" height="87.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="765.3" y="431.0" width="64.0" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Custom…</text></svg>
+<rect x="832.3" y="341.0" width="72.4" height="77.0" rx="3" fill="#c97a20" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="832.3" y="341.0" width="72.4" height="77.0" overflow="hidden"><text x="5" y="14.5" fill="#fff8ee" font-size="10.5" font-weight="600">Canvas2…</text></svg>
+<rect x="907.6" y="341.0" width="72.4" height="77.0" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="907.6" y="341.0" width="72.4" height="77.0" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Line2D …</text></svg>
+<rect x="832.3" y="421.0" width="57.3" height="97.0" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="832.3" y="421.0" width="57.3" height="97.0" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Canva…</text></svg>
+<rect x="892.6" y="421.0" width="87.4" height="63.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="892.6" y="421.0" width="87.4" height="63.7" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Post-Proce…</text></svg>
+<rect x="892.6" y="487.7" width="87.4" height="30.3" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="892.6" y="487.7" width="87.4" height="30.3" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Pixel-Art …</text></svg>
+<rect x="348.7" y="527.5" width="390.4" height="250.0" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="355.7" y="542.0" fill="#E6E9EC" font-size="11" font-weight="700">CLI, Assets &amp; Export</text>
+<rect x="353.2" y="550.0" width="125.1" height="132.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="550.0" width="125.1" height="132.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Single-File Pac…</text></svg>
+<rect x="353.2" y="685.6" width="125.1" height="87.4" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="685.6" width="125.1" height="87.4" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">pite check &amp; as…</text></svg>
+<rect x="481.3" y="550.0" width="99.5" height="110.0" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="481.3" y="550.0" width="99.5" height="110.0" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Cross-Platf…</text></svg>
+<rect x="481.3" y="663.0" width="99.5" height="110.0" rx="3" fill="#343d48" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="481.3" y="663.0" width="99.5" height="110.0" overflow="hidden"><text x="5" y="14.5" fill="#cfd6de" font-size="10.5" font-weight="600">3D Renderin…</text></svg>
+<rect x="583.8" y="550.0" width="73.9" height="72.3" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="583.8" y="550.0" width="73.9" height="72.3" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">pite new…</text></svg>
+<rect x="660.7" y="550.0" width="73.9" height="72.3" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="660.7" y="550.0" width="73.9" height="72.3" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">pite ven…</text></svg>
+<rect x="583.8" y="625.4" width="73.9" height="72.3" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="583.8" y="625.4" width="73.9" height="72.3" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Toolchai…</text></svg>
+<rect x="583.8" y="700.7" width="73.9" height="72.3" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="583.8" y="700.7" width="73.9" height="72.3" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Storefro…</text></svg>
+<rect x="660.7" y="625.4" width="73.9" height="72.3" rx="3" fill="#343d48" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="660.7" y="625.4" width="73.9" height="72.3" overflow="hidden"><text x="5" y="14.5" fill="#cfd6de" font-size="10.5" font-weight="600">Web / HT…</text></svg>
+<rect x="660.7" y="700.7" width="73.9" height="72.3" rx="3" fill="#343d48" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="660.7" y="700.7" width="73.9" height="72.3" overflow="hidden"><text x="5" y="14.5" fill="#cfd6de" font-size="10.5" font-weight="600">Mobile (…</text></svg>
+<rect x="348.7" y="782.5" width="390.4" height="233.0" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="355.7" y="797.0" fill="#E6E9EC" font-size="11" font-weight="700">2D Physics</text>
+<rect x="353.2" y="805.0" width="106.8" height="101.5" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="805.0" width="106.8" height="101.5" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Rapier2D Wor…</text></svg>
+<rect x="353.2" y="909.5" width="106.8" height="101.5" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="353.2" y="909.5" width="106.8" height="101.5" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">RigidBody2D</text></svg>
+<rect x="463.0" y="805.0" width="79.4" height="136.3" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="463.0" y="805.0" width="79.4" height="136.3" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Characte…</text></svg>
+<rect x="463.0" y="944.3" width="79.4" height="66.7" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="463.0" y="944.3" width="79.4" height="66.7" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Collisio…</text></svg>
+<rect x="545.4" y="805.0" width="61.1" height="86.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="545.4" y="805.0" width="61.1" height="86.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Static…</text></svg>
+<rect x="609.4" y="805.0" width="61.1" height="86.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="609.4" y="805.0" width="61.1" height="86.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Area2D…</text></svg>
+<rect x="673.5" y="805.0" width="61.1" height="86.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="673.5" y="805.0" width="61.1" height="86.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">TileMa…</text></svg>
+<rect x="545.4" y="894.6" width="93.1" height="56.7" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="545.4" y="894.6" width="93.1" height="56.7" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Spatial Ra…</text></svg>
+<rect x="545.4" y="954.3" width="93.1" height="56.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="545.4" y="954.3" width="93.1" height="56.7" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">CollisionP…</text></svg>
+<rect x="641.5" y="894.6" width="93.1" height="56.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="641.5" y="894.6" width="93.1" height="56.7" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">2D Physics…</text></svg>
+<rect x="641.5" y="954.3" width="45.1" height="56.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="689.5" y="954.3" width="45.1" height="56.7" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="744.1" y="527.5" width="240.4" height="337.3" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="751.1" y="542.0" fill="#E6E9EC" font-size="11" font-weight="700">UI &amp; Controls</text>
+<rect x="748.6" y="550.0" width="75.1" height="72.2" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="748.6" y="550.0" width="75.1" height="72.2" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Control …</text></svg>
+<rect x="826.7" y="550.0" width="75.1" height="72.2" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="826.7" y="550.0" width="75.1" height="72.2" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Label</text></svg>
+<rect x="904.9" y="550.0" width="75.1" height="72.2" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="904.9" y="550.0" width="75.1" height="72.2" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Button</text></svg>
+<rect x="748.6" y="625.2" width="75.1" height="72.2" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="748.6" y="625.2" width="75.1" height="72.2" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Box &amp; Fl…</text></svg>
+<rect x="826.7" y="625.2" width="75.1" height="72.2" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="826.7" y="625.2" width="75.1" height="72.2" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Grid, Ma…</text></svg>
+<rect x="904.9" y="625.2" width="75.1" height="72.2" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="904.9" y="625.2" width="75.1" height="72.2" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">ScrollCo…</text></svg>
+<rect x="748.6" y="700.4" width="69.1" height="78.5" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="748.6" y="700.4" width="69.1" height="78.5" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Text In…</text></svg>
+<rect x="748.6" y="781.9" width="69.1" height="78.5" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="748.6" y="781.9" width="69.1" height="78.5" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Slider,…</text></svg>
+<rect x="820.7" y="700.4" width="78.1" height="69.4" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="820.7" y="700.4" width="78.1" height="69.4" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">RichText…</text></svg>
+<rect x="901.9" y="700.4" width="78.1" height="69.4" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="901.9" y="700.4" width="78.1" height="69.4" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">TextureR…</text></svg>
+<rect x="820.7" y="772.9" width="61.9" height="87.5" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="820.7" y="772.9" width="61.9" height="87.5" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">UI The…</text></svg>
+<rect x="885.6" y="772.9" width="61.9" height="87.5" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="885.6" y="772.9" width="61.9" height="87.5" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Keyboa…</text></svg>
+<rect x="950.5" y="772.9" width="29.5" height="87.5" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="744.1" y="869.9" width="240.4" height="145.6" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="751.1" y="884.4" fill="#E6E9EC" font-size="11" font-weight="700">Audio</text>
+<rect x="748.6" y="892.4" width="82.2" height="118.6" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="748.6" y="892.4" width="82.2" height="118.6" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Multi-For…</text></svg>
+<rect x="833.8" y="892.4" width="82.2" height="57.8" rx="3" fill="#0b9387" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="833.8" y="892.4" width="82.2" height="57.8" overflow="hidden"><text x="5" y="14.5" fill="#f3fbfa" font-size="10.5" font-weight="600">Dynamic A…</text></svg>
+<rect x="833.8" y="953.2" width="82.2" height="57.8" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="833.8" y="953.2" width="82.2" height="57.8" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">2D Positi…</text></svg>
+<rect x="919.1" y="892.4" width="60.9" height="78.1" rx="3" fill="#b84343" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="919.1" y="892.4" width="60.9" height="78.1" overflow="hidden"><text x="5" y="14.5" fill="#fff4f4" font-size="10.5" font-weight="600">Audio …</text></svg>
+<rect x="919.1" y="973.5" width="60.9" height="37.5" rx="3" fill="#2d7dd2" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="919.1" y="973.5" width="60.9" height="37.5" overflow="hidden"><text x="5" y="14.5" fill="#f3f8fe" font-size="10.5" font-weight="600">Loopin…</text></svg>
+<rect x="1007.0" y="84.0" width="977.0" height="940.0" rx="8" fill="#101419" stroke="#2A3138" stroke-width="1.5"/>
+<text x="1019.0" y="106.0" fill="#E6E9EC" font-size="13.5" font-weight="700">Game-Dev Importance (Area &amp; Color = Importance)</text>
+<rect x="1015.5" y="118.5" width="304.9" height="481.2" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1022.5" y="133.0" fill="#E6E9EC" font-size="11" font-weight="700">Visual Editor</text>
+<rect x="1020.0" y="141.0" width="96.6" height="141.4" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="141.0" width="96.6" height="141.4" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Dockable &amp; …</text></svg>
+<rect x="1119.6" y="141.0" width="96.6" height="141.4" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1119.6" y="141.0" width="96.6" height="141.4" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Scene Tree …</text></svg>
+<rect x="1219.3" y="141.0" width="96.6" height="141.4" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1219.3" y="141.0" width="96.6" height="141.4" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Viewport Gi…</text></svg>
+<rect x="1020.0" y="285.4" width="146.5" height="93.2" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="285.4" width="146.5" height="93.2" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Schema-Driven Insp…</text></svg>
+<rect x="1169.5" y="285.4" width="146.5" height="93.2" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1169.5" y="285.4" width="146.5" height="93.2" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Playtest Controls …</text></svg>
+<rect x="1020.0" y="381.6" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="381.6" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Project Set…</text></svg>
+<rect x="1020.0" y="453.8" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="453.8" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Code Editor…</text></svg>
+<rect x="1020.0" y="526.0" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="526.0" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Pyright LSP…</text></svg>
+<rect x="1119.6" y="381.6" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1119.6" y="381.6" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Dedicated A…</text></svg>
+<rect x="1219.3" y="381.6" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1219.3" y="381.6" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">TileMap Vie…</text></svg>
+<rect x="1119.6" y="453.8" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1119.6" y="453.8" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Assets Brow…</text></svg>
+<rect x="1119.6" y="526.0" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1119.6" y="526.0" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Visual Anim…</text></svg>
+<rect x="1219.3" y="453.8" width="96.6" height="69.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1219.3" y="453.8" width="96.6" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Runtime Pro…</text></svg>
+<rect x="1219.3" y="526.0" width="46.8" height="69.2" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1219.3" y="526.0" width="46.8" height="69.2" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">Pyth…</text></svg>
+<rect x="1269.1" y="526.0" width="46.8" height="33.1" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1269.1" y="526.0" width="46.8" height="33.1" overflow="hidden"><text x="5" y="14.5" fill="#cfd6de" font-size="10.5" font-weight="600">Edit…</text></svg>
+<rect x="1269.1" y="562.1" width="46.8" height="33.1" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1269.1" y="562.1" width="46.8" height="33.1" overflow="hidden"><text x="5" y="14.5" fill="#cfd6de" font-size="10.5" font-weight="600">Edit…</text></svg>
+<rect x="1015.5" y="604.7" width="304.9" height="410.8" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1022.5" y="619.2" fill="#E6E9EC" font-size="11" font-weight="700">Scene &amp; Core</text>
+<rect x="1020.0" y="627.2" width="96.6" height="139.8" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="627.2" width="96.6" height="139.8" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Node &amp; Node…</text></svg>
+<rect x="1119.6" y="627.2" width="96.6" height="139.8" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1119.6" y="627.2" width="96.6" height="139.8" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">.ptscn TOML…</text></svg>
+<rect x="1219.3" y="627.2" width="96.6" height="139.8" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1219.3" y="627.2" width="96.6" height="139.8" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Scene Switc…</text></svg>
+<rect x="1020.0" y="770.0" width="113.7" height="119.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="770.0" width="113.7" height="119.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Camera2D (Smo…</text></svg>
+<rect x="1020.0" y="892.0" width="113.7" height="119.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1020.0" y="892.0" width="113.7" height="119.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">AnimationPlay…</text></svg>
+<rect x="1136.7" y="770.0" width="88.1" height="75.1" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1136.7" y="770.0" width="88.1" height="75.1" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Binary _ca…</text></svg>
+<rect x="1227.8" y="770.0" width="88.1" height="75.1" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1227.8" y="770.0" width="88.1" height="75.1" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Reusable S…</text></svg>
+<rect x="1136.7" y="848.1" width="82.8" height="80.0" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1136.7" y="848.1" width="82.8" height="80.0" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Node Grou…</text></svg>
+<rect x="1136.7" y="931.0" width="82.8" height="80.0" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1136.7" y="931.0" width="82.8" height="80.0" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Timer Node</text></svg>
+<rect x="1222.4" y="848.1" width="45.3" height="70.7" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1270.7" y="848.1" width="45.3" height="70.7" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1222.4" y="921.8" width="74.2" height="43.1" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1222.4" y="921.8" width="74.2" height="43.1" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">Camera S…</text></svg>
+<rect x="1222.4" y="967.9" width="74.2" height="43.1" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1222.4" y="967.9" width="74.2" height="43.1" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">Animatio…</text></svg>
+<rect x="1299.6" y="921.8" width="16.3" height="89.2" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1325.4" y="118.5" width="322.5" height="370.3" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1332.4" y="133.0" fill="#E6E9EC" font-size="11" font-weight="700">2D Rendering &amp; VFX</text>
+<rect x="1329.9" y="141.0" width="102.5" height="131.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="141.0" width="102.5" height="131.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">wgpu Batch S…</text></svg>
+<rect x="1435.5" y="141.0" width="102.5" height="131.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1435.5" y="141.0" width="102.5" height="131.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Sprite2D</text></svg>
+<rect x="1541.0" y="141.0" width="102.5" height="131.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1541.0" y="141.0" width="102.5" height="131.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">AnimatedSpri…</text></svg>
+<rect x="1329.9" y="275.1" width="97.0" height="138.5" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="275.1" width="97.0" height="138.5" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Custom Font…</text></svg>
+<rect x="1329.9" y="416.6" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="416.6" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">TileMap2D R…</text></svg>
+<rect x="1429.9" y="275.1" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1429.9" y="275.1" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Canvas2D (_…</text></svg>
+<rect x="1429.9" y="345.8" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1429.9" y="345.8" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">CanvasLayer…</text></svg>
+<rect x="1429.9" y="416.6" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1429.9" y="416.6" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Custom 2D S…</text></svg>
+<rect x="1529.9" y="275.1" width="113.6" height="57.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1529.9" y="275.1" width="113.6" height="57.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">2D Particle S…</text></svg>
+<rect x="1529.9" y="335.7" width="113.6" height="57.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1529.9" y="335.7" width="113.6" height="57.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Pixel-Art &amp; V…</text></svg>
+<rect x="1529.9" y="396.4" width="74.7" height="42.5" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1529.9" y="396.4" width="74.7" height="42.5" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">Line2D &amp;…</text></svg>
+<rect x="1529.9" y="441.8" width="74.7" height="42.5" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1529.9" y="441.8" width="74.7" height="42.5" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">2D Light…</text></svg>
+<rect x="1607.6" y="396.4" width="35.9" height="88.0" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1653.0" y="118.5" width="322.5" height="370.3" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1660.0" y="133.0" fill="#E6E9EC" font-size="11" font-weight="700">UI &amp; Controls</text>
+<rect x="1657.5" y="141.0" width="102.5" height="131.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1657.5" y="141.0" width="102.5" height="131.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Control Base…</text></svg>
+<rect x="1763.0" y="141.0" width="102.5" height="131.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1763.0" y="141.0" width="102.5" height="131.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Label</text></svg>
+<rect x="1868.5" y="141.0" width="102.5" height="131.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1868.5" y="141.0" width="102.5" height="131.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Button</text></svg>
+<rect x="1657.5" y="275.1" width="97.0" height="138.5" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1657.5" y="275.1" width="97.0" height="138.5" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Box &amp; Flow …</text></svg>
+<rect x="1657.5" y="416.6" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1657.5" y="416.6" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Grid, Margi…</text></svg>
+<rect x="1757.4" y="275.1" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1757.4" y="275.1" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Text Input …</text></svg>
+<rect x="1757.4" y="345.8" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1757.4" y="345.8" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Slider, Pro…</text></svg>
+<rect x="1757.4" y="416.6" width="97.0" height="67.8" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1757.4" y="416.6" width="97.0" height="67.8" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">TextureRect…</text></svg>
+<rect x="1857.4" y="275.1" width="113.6" height="57.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1857.4" y="275.1" width="113.6" height="57.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">UI Theme / St…</text></svg>
+<rect x="1857.4" y="335.7" width="113.6" height="57.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1857.4" y="335.7" width="113.6" height="57.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Keyboard / Ga…</text></svg>
+<rect x="1857.4" y="396.4" width="74.7" height="42.5" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1857.4" y="396.4" width="74.7" height="42.5" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">ScrollCo…</text></svg>
+<rect x="1857.4" y="441.8" width="74.7" height="42.5" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1857.4" y="441.8" width="74.7" height="42.5" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">CheckBox…</text></svg>
+<rect x="1935.1" y="396.4" width="35.9" height="88.0" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1325.4" y="493.8" width="420.4" height="274.6" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1332.4" y="508.3" fill="#E6E9EC" font-size="11" font-weight="700">2D Physics</text>
+<rect x="1329.9" y="516.3" width="107.5" height="122.3" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="516.3" width="107.5" height="122.3" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Rapier2D Wor…</text></svg>
+<rect x="1329.9" y="641.7" width="107.5" height="122.3" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="641.7" width="107.5" height="122.3" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">CollisionSha…</text></svg>
+<rect x="1440.5" y="516.3" width="107.5" height="122.3" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1440.5" y="516.3" width="107.5" height="122.3" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">StaticBody2D</text></svg>
+<rect x="1440.5" y="641.7" width="107.5" height="122.3" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1440.5" y="641.7" width="107.5" height="122.3" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">CharacterBod…</text></svg>
+<rect x="1551.0" y="516.3" width="125.9" height="104.4" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1551.0" y="516.3" width="125.9" height="104.4" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Area2D Triggers</text></svg>
+<rect x="1679.9" y="516.3" width="61.5" height="104.4" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1679.9" y="516.3" width="61.5" height="104.4" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">RigidB…</text></svg>
+<rect x="1551.0" y="623.7" width="93.7" height="68.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1551.0" y="623.7" width="93.7" height="68.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">TileMap2D …</text></svg>
+<rect x="1551.0" y="695.4" width="93.7" height="68.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1551.0" y="695.4" width="93.7" height="68.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Spatial Ra…</text></svg>
+<rect x="1647.7" y="623.7" width="45.3" height="68.6" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1696.0" y="623.7" width="45.3" height="68.6" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1647.7" y="695.4" width="45.3" height="68.6" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1696.0" y="695.4" width="45.3" height="68.6" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1325.4" y="773.5" width="420.4" height="242.0" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1332.4" y="788.0" fill="#E6E9EC" font-size="11" font-weight="700">Scripting &amp; Gameplay</text>
+<rect x="1329.9" y="796.0" width="122.1" height="106.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="796.0" width="122.1" height="106.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Embedded Python…</text></svg>
+<rect x="1329.9" y="905.0" width="122.1" height="106.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1329.9" y="905.0" width="122.1" height="106.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Descriptors, ge…</text></svg>
+<rect x="1455.0" y="796.0" width="122.1" height="106.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1455.0" y="796.0" width="122.1" height="106.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">User Save Data …</text></svg>
+<rect x="1455.0" y="905.0" width="122.1" height="106.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1455.0" y="905.0" width="122.1" height="106.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">pite.action Key…</text></svg>
+<rect x="1580.2" y="796.0" width="79.1" height="80.1" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1580.2" y="796.0" width="79.1" height="80.1" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Tweens (…</text></svg>
+<rect x="1662.3" y="796.0" width="79.1" height="80.1" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1662.3" y="796.0" width="79.1" height="80.1" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Live Hot…</text></svg>
+<rect x="1580.2" y="879.0" width="72.8" height="87.0" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1580.2" y="879.0" width="72.8" height="87.0" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Gamepad…</text></svg>
+<rect x="1580.2" y="969.0" width="72.8" height="42.0" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1580.2" y="969.0" width="72.8" height="42.0" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">Project…</text></svg>
+<rect x="1655.9" y="879.0" width="41.2" height="74.1" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1700.1" y="879.0" width="41.2" height="74.1" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1655.9" y="956.2" width="55.9" height="54.8" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1655.9" y="956.2" width="55.9" height="54.8" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">Local…</text></svg>
+<rect x="1714.9" y="956.2" width="26.5" height="54.8" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1750.9" y="493.8" width="224.6" height="357.6" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1757.9" y="508.3" fill="#E6E9EC" font-size="11" font-weight="700">CLI, Assets &amp; Export</text>
+<rect x="1755.4" y="516.3" width="106.3" height="124.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1755.4" y="516.3" width="106.3" height="124.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">pite new / r…</text></svg>
+<rect x="1864.7" y="516.3" width="106.3" height="124.1" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1864.7" y="516.3" width="106.3" height="124.1" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">pite check &amp;…</text></svg>
+<rect x="1755.4" y="643.4" width="131.6" height="100.3" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1755.4" y="643.4" width="131.6" height="100.3" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Single-File Pack…</text></svg>
+<rect x="1755.4" y="746.7" width="131.6" height="100.3" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1755.4" y="746.7" width="131.6" height="100.3" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Cross-Platform D…</text></svg>
+<rect x="1889.9" y="643.4" width="81.1" height="79.6" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1889.9" y="643.4" width="81.1" height="79.6" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Toolchain…</text></svg>
+<rect x="1889.9" y="726.0" width="81.1" height="38.3" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1889.9" y="726.0" width="81.1" height="38.3" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">pite vend…</text></svg>
+<rect x="1889.9" y="767.3" width="39.0" height="38.3" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1889.9" y="808.6" width="39.0" height="38.3" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1932.0" y="767.3" width="39.0" height="38.3" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1932.0" y="808.6" width="39.0" height="38.3" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+<rect x="1750.9" y="856.5" width="224.6" height="159.0" rx="5" fill="#14181D" stroke="#2A3138" stroke-width="1.2"/>
+<text x="1757.9" y="871.0" fill="#E6E9EC" font-size="11" font-weight="700">Audio</text>
+<rect x="1755.4" y="879.0" width="89.1" height="132.0" rx="3" fill="#8b2fc9" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1755.4" y="879.0" width="89.1" height="132.0" overflow="hidden"><text x="5" y="14.5" fill="#fbf5ff" font-size="10.5" font-weight="600">Multi-Form…</text></svg>
+<rect x="1847.4" y="879.0" width="60.3" height="95.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1847.4" y="879.0" width="60.3" height="95.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Dynami…</text></svg>
+<rect x="1910.7" y="879.0" width="60.3" height="95.2" rx="3" fill="#5850ec" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1910.7" y="879.0" width="60.3" height="95.2" overflow="hidden"><text x="5" y="14.5" fill="#f4f3ff" font-size="10.5" font-weight="600">Loopin…</text></svg>
+<rect x="1847.4" y="977.2" width="81.4" height="33.8" rx="3" fill="#4a6b82" stroke="#0B0E11" stroke-width="0.9"/>
+<svg x="1847.4" y="977.2" width="81.4" height="33.8" overflow="hidden"><text x="5" y="14.5" fill="#f2f7fa" font-size="10.5" font-weight="600">2D Positi…</text></svg>
+<rect x="1931.8" y="977.2" width="39.2" height="33.8" rx="3" fill="#323a45" stroke="#0B0E11" stroke-width="0.9"/>
+</svg>
